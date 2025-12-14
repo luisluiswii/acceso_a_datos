@@ -1,0 +1,3 @@
+Numero de lineas: 5
+Numero de palabras: 16
+Numero de char: 146

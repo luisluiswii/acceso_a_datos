@@ -1,0 +1,4 @@
+Nombre     Puesto          Salario   
+Ana        Programadora    2000      
+Luis       Administrador   1800      
+Marta      Diseñadora      1950      
